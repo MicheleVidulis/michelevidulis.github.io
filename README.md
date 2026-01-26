@@ -29,7 +29,7 @@ GitHub Pages will automatically serve the content of the `docs/` directory from 
 
 
 ```bash
-mv public/* docs/
+rm -rf docs/ && mv public/ docs/
 ```
 
 
