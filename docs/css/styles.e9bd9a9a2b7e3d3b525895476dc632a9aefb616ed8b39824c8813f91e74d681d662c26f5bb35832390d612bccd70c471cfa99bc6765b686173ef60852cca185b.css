@@ -1610,6 +1610,7 @@ code {
   .profile .profile-photo {
     width: 40%;
     flex-basis: 40%;
+    aspect-ratio: 1/1;
     padding-top: 100%;
   }
   .profile .profile-info {
