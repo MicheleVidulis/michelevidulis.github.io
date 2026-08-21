@@ -1,0 +1,19 @@
+{{/*
+Paired shortcode wrapping inner markdown content in a scrollable container.
+Within an item, a single newline becomes an aligned soft line break;
+a blank line (double newline) starts a new list item with extra spacing.
+Usage:
+{{< scroll class="news-scroll" >}}
+- item one
+  continuation of item one, same bullet
+
+- item two
+{{< /scroll >}}
+*/}}
+{{- $class := .Get "class" | default "scroll-box" -}}
+{{- $content := .Inner -}}
+{{- $content = replaceRE `[ \t]+\n` "\n" $content -}}
+{{- $content = replaceRE `\n` "  \n" $content -}}
+<div class="{{ $class }}">
+{{ $content | markdownify }}
+</div>

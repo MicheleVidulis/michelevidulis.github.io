@@ -35,4 +35,4 @@ rm -rf docs/ && mv public/ docs/
 
 ## Credits
 
-The website is based on [Desmond](https://desmondlzy.me/)'s design, [Bloggraph](https://github.com/desmondlzy/bloggraph), a [Hugo](https://gohugo.io/) theme for showcasing research projects and profiles.
+The website is based on [Desmond Liu](https://desmondlzy.me/)'s design, [Bloggraph](https://github.com/desmondlzy/bloggraph), a [Hugo](https://gohugo.io/) theme for showcasing research projects and profiles.

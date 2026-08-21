@@ -1,21 +1,53 @@
 ---
 title: Michele Vidulis
+description: "PhD at EPFL working on physics-based simulation, optimization, computational design, and digital fabrication."
+image: "images/profile.png"
 ---
 {{< numbering h2=false h3=false >}}
 
+<!-- job-market banner: delete or comment out this block to remove -->
+*I will be on the job market starting 2027. Feel free to [reach out](mailto:michele.vidulis@epfl.ch)!*
+<!-- /job-market banner -->
+
 {{< profile src="images/profile.png" >}}
 
-I am a PhD student at the [Geometric Computing Laboratory](https://gcm.epfl.ch/), [EPFL](https://www.epfl.ch/en/), advised by Prof. [Mark Pauly](https://scholar.google.com/citations?user=bY63wY8AAAAJ&hl=en&oi=ao).
+I am currently interning at [Adobe Research, Paris](https://research.adobe.com/careers/paris/).
+
+I completed my PhD advised by Prof. [Mark Pauly](https://scholar.google.com/citations?user=bY63wY8AAAAJ&hl=en&oi=ao) in May 2026 at the [Geometric Computing Laboratory](https://gcm.epfl.ch/), [EPFL](https://www.epfl.ch/en/). In the fall, I am rejoining the lab as a postdoctoral researcher.
 
 I am interested in physics-based simulation, optimization, computational design, and digital fabrication.
 
-During my PhD, I was fortunate to work with Prof. [Julian Panetta](https://julianpanetta.com/) (UC Davis) and Prof. [Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/) (University of Toronto). I interned at [Disney Research | Studios](https://studios.disneyresearch.com/) in the Rendering and Simulation group with [Vinicius Da Costa De Azevedo](https://studios.disneyresearch.com/people/vinicius-da-costa-de-azevedo/) and [Jingwei Tang](https://studios.disneyresearch.com/people/jingwei-tang/).
+During my PhD, I was fortunate to work with Prof. [Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/) (University of Toronto) and Prof. [Julian Panetta](https://julianpanetta.com/) (UC Davis). I interned at [Disney Research | Studios](https://studios.disneyresearch.com/) in the Rendering and Simulation group working with [Vinicius Da Costa De Azevedo](https://studios.disneyresearch.com/people/vinicius-da-costa-de-azevedo/) and [Jingwei Tang](https://studios.disneyresearch.com/people/jingwei-tang/).
 
 I hold a double MSc in Computational Science and Engineering from EPFL and [Politecnico di Milano](https://www.polimi.it/en/). I received my BSc in Mathematical Engineering at Politecnico di Milano.
 
 {{< /profile >}}
 
 {{< icon-link >}}
+
+<!-- news section: delete or comment out this block to remove -->
+## NEWS
+
+{{< scroll class="news-scroll" >}}
+
+- Jun 2026 — I joined [Adobe Research, Paris](https://research.adobe.com/careers/paris/) for a summer internship.
+- Jun 2026 — I gave the course _Cone-Nets: Theory and Interactive Design_ at [SGP 2026](https://sgp26.org/) with [Klara Mundilova](https://klaramundilova.com/).
+Here is the [course material](https://sgp26.org/program/) and the [lecture recording](https://www.youtube.com/watch?v=G5_odTMT7dY).
+- May 2026 – I defended my PhD thesis!
+Thanks to Prof. Olga Sorkine-Hornung (ETH), Prof. Chris Wojtan (ISTA), Prof. Miguel A. Otaduy (Universidad Rey Juan Carlos), and Prof. Wenzel Jakob (EPFL). And very special thanks to Prof. Mark Pauly for his guidance and support!
+- Feb 2026 – I took part in the [Structural Origami Gathering 2026](https://structuralorigami.com/) at the Bernoulli Center, EPFL.
+- Oct 2025 — Our _C-Tubes_ code received the [Graphics Replicability Stamp](https://www.replicabilitystamp.org/).
+- Jul 2025 — We received the [Best Paper Honorable Mention](https://blog.siggraph.org/2025/06/siggraph-2025-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/)  at SIGGRAPH 2025 for our work on _C-Tubes_!
+- Jul 2025 — The [_C-Tubes_](https://github.com/EPFL-LGG/C-Tubes) code is now publicly available.
+- May 2025 — Our paper [_C-Tubes: Design and Optimization of Tubular Structures Composed of Developable Strips_](https://dl.acm.org/doi/10.1145/3730933) got accepted at SIGGRAPH 2025!
+- Feb 2025 — I joined [Disney Research | Studios](https://studios.disneyresearch.com/) for an internship in the Rendering and Simulation group.
+- Oct 2024 — We released the [_Tencers_](https://github.com/EPFL-LGG/Tencers) code
+- Sep 2024 — Our paper [_Tencers: Tension-Constrained Elastic Rods_](https://dl.acm.org/doi/10.1145/3687967) got accepted at SIGGRAPH Asia 2024!
+- Jul 2023 — We released the [_Elastic Knots_](https://github.com/EPFL-LGG/ElasticKnots) code.
+- May 2023 — Our paper [_Computational Exploration of Multistable Elastic Knots_](https://dl.acm.org/doi/10.1145/3592399) got accepted at SIGGRAPH 2023!
+
+{{< /scroll >}}
+<!-- /news section -->
 
 ## PUBLICATIONS
 
@@ -24,123 +56,22 @@ I hold a double MSc in Computational Science and Engineering from EPFL and [Poli
 {{< publication/single title="Tencers: Tension-Constrained Elastic Rods" >}}
 {{< publication/single title="Computational Exploration of Multistable Elastic Knots" >}}
 
-<!-- {{< figure src="teaser.jpg" caption="Welcome to the example website of Bloggraph." >}}
+<!-- awards section: delete or comment out this block to remove -->
+## AWARDS
 
-Welcome to the example website of the [Hugo](https://gohugo.io) theme Bloggraph. 
-The design of Bloggraph takes lots of inspiration from the style of ACM SIGGRAPH technical paper,
-with a special focus on showcasing research projects and profiles.
+- Best Paper Award (Honorable Mention) – SIGGRAPH 2025
+- Teaching Assistant Award – EPFL, 2024
+- EDIC Fellowship – EPFL, 2021
+- EPFL Excellence Fellowship – 2019–2020
+- High Merit Scholarship (GPA > 29/30) – Politecnico di Milano, 2015–2019
+- Best Freshmen Award – Politecnico di Milano, 2015
+<!-- /awards section -->
 
-This website is a minimal example, as well as a tutorial that could get you a quick start.
+<!-- teaching section: delete or comment out this block to remove -->
+<!-- ## TEACHING
 
-{{< icon-link >}}
-
-## Start with the Source Code of This Website
-
-The best way to get started is get a copy of the source code of this example website and change it as per your need. 
-Simply clone the [github repo](https://github.com/desmondlzy/bloggraph-example) with `--recursive`.
-```
-git clone --recursive https://github.com/desmondlzy/bloggraph-example yourwebsite
-```
-
-Then try `cd yourwebsite; hugo serve` you shall see the example website running at `localhost:1313/`. Make sure you've [installed Hugo extended version](https://gohugo.io/getting-started/installing/) (v0.90.0+) before this.
-
-### Recommended Directory Layout
-
-If you're working with the example website, you're already set. If you are migrating an existing Hugo project, it's highly recommended to organize files as the following:
-
-```
-content/
-├─ publications/
-│  ├─ _index.md (if you want to customize the publication list page)
-│  ├─ pequalsnp.md
-│  ├─ other-projects.md
-├─ _index.md (home page)
-static/
-├─ sass/
-│  ├─ _custom.sass (recommended place to override the default sass)
-themes/
-├─ bloggraph/
-config.toml
-```
-
-## Site Configuration
-
-Change the corresponding fields in your [site configuration](https://gohugo.io/getting-started/configuration/#configuration-file) at `config.toml` to customize the following.
-
-### Site Owner Name
-
-Change `name` in `[params.author]`. It will be used to highlight your name in the author list of the publication.
-
-### Social Media Links
-
-Change the fields in `[params.author]`. This determines what `{{</* icon-link */>}}` shows.
-
-{{< icon-link >}}
-
-Currently, only `linkedin`, `github` and `email` are supported.
-Want more? Tweak `themes/bloggraph/shortcodes/icon-link.html` and file a [pull request](https://github.com/desmondlzy/bloggraph/pulls) to let everyone benefit from it!
-
-### Tabs in the Navigation Bar
-
-Change `[menus.main]`. See [official documentation on menus](https://gohugo.io/content-management/menus) for more info.
-
-## Home Page
-
-Home page (the page shown at the root of your website) is generated from the `content/_index.md`. As usual, use [markdown syntax](https://www.markdownguide.org/) to write things on your home page.
-
-
-## Publication
-
-Some tools that may come in handy when you write the publication page.
-
-
-### Add a Publication/Project Page
-
-Set the front matter `type` to be `publications`.
-The following command which creates all the boilerplate and front matters will take care of everything.
-
-```
-hugo new publications/p-equals-np/index.md
-```
-
-The authors and affiliations information will be parsed from the frontmatters and displayed on the page automatically.
-
-### Show the Overview of a Publication from Markdown
-
-A [shortcode](https://gohugo.io/content-management/shortcodes) is bundled so that you can refer a publication page in the website from any page by this shortcode 
-
-```
-{{</* publication/single title="Realtime Rendering on a Single Thread" */>}}
-```
-
-{{< publication/single title="Realtime Rendering on a Single Thread" >}}
-
-### Publication List
-
-A list of publication is automatically generated at `baseURL/publications`. You can add customized content before the list at `content/publications/_index.md`.
-
-## Extras
-
-I like snacks...
-
-### Icon Link
-
-Display the your social media links as per the site configuration.
-
-```
-{{</* icon-link */>}}
-```
-
-{{< icon-link >}}
-
-### Number the Headings/Figures
-
-Use __shortcode__ in the markdown file to number all the h2/h3 headings in the page.
-
-```
-{{</* numbering */>}}
-```
-
-{{< figure src="eyerolls.jpg" caption="Include a second figure in the post and the figure counter goes up automatically!" >}}
-
-Use __HTML class__ `count-figure` and `count-h2h3` if you work with HTML. All the descendants of the container of the corresponding class will have the numbering enabled. -->
+- Computer Graphics
+- Geometric Computing
+- Theory of Computation
+- Advanced Information, Computation, and Communication -->
+<!-- /teaching section -->

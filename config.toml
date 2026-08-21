@@ -10,6 +10,12 @@ theme = 'bloggraph'
     email = "michele.vidulis@epfl.ch"
     cv = "files/cv.pdf"
 
+[params]
+    description = "PhD at EPFL, working on physics-based simulation, optimization, computational design, and digital fabrication."
+    keywords = "Michele Vidulis, physics-based simulation, computational design, digital fabrication, computer graphics, differentiable physics"
+    logo = "profile.png"
+    image = "profile.png"
+
 [menu]
 [[menu.main]]
     name = "Home"

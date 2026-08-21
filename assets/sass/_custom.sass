@@ -1,0 +1,39 @@
+// project-level style overrides (loaded after the theme's own _custom.sass)
+
+// profile photo size — theme default is 30% / max-width 220px (desktop),
+// 35%/180px (<=900px), 40%/150px (<=600px). Tweak the max-width values to resize.
+.profile .profile-photo
+  max-width: 260px
+
+@media (max-width: 900px)
+  .profile .profile-photo
+    max-width: 240px
+
+@media (max-width: 600px)
+  .profile .profile-photo
+    max-width: 160px
+
+.news-scroll
+  // approx. visible entries before scrolling kicks in.
+  // height = lines * 1.45em (site line-height) + 0.8em buffer — tweak the number below to change how many show.
+  --visible-lines: 10
+  max-height: calc(var(--visible-lines) * 1.45em + 0.8em)
+  overflow-y: auto
+  padding-right: 0.5em
+
+  ul
+    list-style-position: outside
+    padding-left: 1.3em
+
+  li
+    margin-bottom: 0.5em
+
+  &::-webkit-scrollbar
+    width: 6px
+
+  &::-webkit-scrollbar-thumb
+    background-color: var(--accent)
+    border-radius: 3px
+
+  &::-webkit-scrollbar-track
+    background: transparent
