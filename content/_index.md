@@ -65,7 +65,8 @@ Thanks to Prof. Olga Sorkine-Hornung (ETH), Prof. Chris Wojtan (ISTA), Prof. Mig
 - Best Paper Award (Honorable Mention) – SIGGRAPH 2025
 - Teaching Assistant Award – EPFL, 2024
 - EDIC Fellowship – EPFL, 2021
-- EPFL Excellence Fellowship – 2019–2020
+- Excellence Fellowship – EPFL, 2019–2020
+- Alta Scuola Politecnica admission (honours programme; declined) – Politecnico di Milano, 2018
 - High Merit Scholarship (GPA > 29/30) – Politecnico di Milano, 2015–2019
 - Best Freshmen Award – Politecnico di Milano, 2015
 <!-- /awards section -->
