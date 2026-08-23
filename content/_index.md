@@ -45,6 +45,9 @@ Thanks to Prof. Olga Sorkine-Hornung (ETH), Prof. Chris Wojtan (ISTA), Prof. Mig
 - Sep 2024 — Our paper [_Tencers: Tension-Constrained Elastic Rods_](https://dl.acm.org/doi/10.1145/3687967) got accepted at SIGGRAPH Asia 2024!
 - Jul 2023 — We released the code to simulate [_Elastic Knots_](https://github.com/EPFL-LGG/ElasticKnots).
 - May 2023 — Our paper [_Computational Exploration of Multistable Elastic Knots_](https://dl.acm.org/doi/10.1145/3592399) got accepted at SIGGRAPH 2023!
+- Oct 2022 — I gave a talk at [Graphyz 2](https://project.inria.fr/graphyz2/) about _Multi-stable elastic knots with self-contact_.
+- Sep 2022 — I am attending the conference [The Interdisciplinary World of Tangling](https://www.matters-of-activity.de/en/activities/8011/the-interdisciplinary-world-of-tangling) in Potsdam. Write me a message if you want to meet and discuss about knots and geometry!
+
 
 {{< /scroll >}}
 <!-- /news section -->
