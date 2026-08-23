@@ -41,9 +41,9 @@ Thanks to Prof. Olga Sorkine-Hornung (ETH), Prof. Chris Wojtan (ISTA), Prof. Mig
 - Jul 2025 — The [_C-Tubes_](https://github.com/EPFL-LGG/C-Tubes) code is now publicly available.
 - May 2025 — Our paper [_C-Tubes: Design and Optimization of Tubular Structures Composed of Developable Strips_](https://dl.acm.org/doi/10.1145/3730933) got accepted at SIGGRAPH 2025!
 - Feb 2025 — I joined [Disney Research | Studios](https://studios.disneyresearch.com/) for an internship in the Rendering and Simulation group.
-- Oct 2024 — We released the [_Tencers_](https://github.com/EPFL-LGG/Tencers) code
+- Oct 2024 — We released the [_Tencers_](https://github.com/EPFL-LGG/Tencers) code.
 - Sep 2024 — Our paper [_Tencers: Tension-Constrained Elastic Rods_](https://dl.acm.org/doi/10.1145/3687967) got accepted at SIGGRAPH Asia 2024!
-- Jul 2023 — We released the [_Elastic Knots_](https://github.com/EPFL-LGG/ElasticKnots) code.
+- Jul 2023 — We released the code to simulate [_Elastic Knots_](https://github.com/EPFL-LGG/ElasticKnots).
 - May 2023 — Our paper [_Computational Exploration of Multistable Elastic Knots_](https://dl.acm.org/doi/10.1145/3592399) got accepted at SIGGRAPH 2023!
 
 {{< /scroll >}}
