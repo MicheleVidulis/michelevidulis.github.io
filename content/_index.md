@@ -1,7 +1,7 @@
 ---
 title: Michele Vidulis
 description: "PhD at EPFL working on physics-based simulation, optimization, computational design, and digital fabrication."
-image: "images/profile.png"
+image: "profile.png"
 ---
 {{< numbering h2=false h3=false >}}
 
@@ -33,9 +33,9 @@ I hold a double MSc in Computational Science and Engineering from EPFL and [Poli
 - Jun 2026 — I joined [Adobe Research, Paris](https://research.adobe.com/careers/paris/) for a summer internship.
 - Jun 2026 — I gave the course _Cone-Nets: Theory and Interactive Design_ at [SGP 2026](https://sgp26.org/) with [Klara Mundilova](https://klaramundilova.com/).
 Here is the [course material](https://sgp26.org/program/) and the [lecture recording](https://www.youtube.com/watch?v=G5_odTMT7dY).
-- May 2026 – I defended my PhD thesis!
+- May 2026 — I defended my PhD thesis!
 Thanks to Prof. Olga Sorkine-Hornung (ETH), Prof. Chris Wojtan (ISTA), Prof. Miguel A. Otaduy (Universidad Rey Juan Carlos), and Prof. Wenzel Jakob (EPFL). And very special thanks to Prof. Mark Pauly for his guidance and support!
-- Feb 2026 – I took part in the [Structural Origami Gathering 2026](https://structuralorigami.com/) at the Bernoulli Center, EPFL.
+- Feb 2026 — I took part in the [Structural Origami Gathering 2026](https://structuralorigami.com/) at the Bernoulli Center, EPFL.
 - Oct 2025 — Our _C-Tubes_ code received the [Graphics Replicability Stamp](https://www.replicabilitystamp.org/).
 - Jul 2025 — We received the [Best Paper Honorable Mention](https://blog.siggraph.org/2025/06/siggraph-2025-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/)  at SIGGRAPH 2025 for our work on _C-Tubes_!
 - Jul 2025 — The [_C-Tubes_](https://github.com/EPFL-LGG/C-Tubes) code is now publicly available.
