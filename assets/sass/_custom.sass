@@ -27,12 +27,126 @@
   .profile .profile-info
     margin-top: 1rem
     align-self: stretch // full width, so left-aligned text lines up with the rest of the page
-  // contact links (email, LinkedIn, GitHub, CV): one per line on phones; one row on desktop
+
+// contact links (layouts/shortcodes/icon-link.html): full labels on desktop
+// (email address, linkedin/..., github/...); short labels on phones and small tablets
+// so all four fit on one row. Change 900px below to move the switch point.
+.profile-social .label-short
+  display: none
+
+@media (max-width: 900px)
+  .profile-social .label-full
+    display: none
+  .profile-social .label-short
+    display: inline
   .profile-social-box
-    flex-direction: column
-    gap: 0.3rem
+    column-gap: 0.9em
+    row-gap: 0.3rem
   .profile-social
     padding-right: 0
+    white-space: nowrap // keep icon and label together if the row ever wraps
+
+// affiliation logos (list in layouts/partials/logos.html): small. With a mouse: gray, color on hover.
+// On touch screens (no hover): always in color, since a hover effect can't be seen there.
+// All logos share one height (files are cropped to the logo itself, no margins);
+// change --logo-height to resize them. A logo only gets smaller than that if its
+// column is too narrow to fit it.
+.logo-row
+  --logo-height: 21px
+  display: flex
+  flex-wrap: wrap
+  align-items: center
+  gap: 0.7rem 1.5rem
+  margin: 1.2rem 0 0.5rem
+
+  a
+    display: flex
+    justify-content: center
+    min-width: 0
+    line-height: 0
+
+  img
+    width: auto
+    height: auto
+    max-height: calc(var(--logo-height) * var(--logo-scale, 1)) // --logo-scale: per-logo "scale" in the list
+    max-width: 100%
+
+// devices with a mouse/trackpad (desktop): gray and faded, full color on hover
+@media (hover: hover)
+  .logo-row
+    img
+      filter: grayscale(100%)
+      opacity: 0.65
+      transition: filter 0.2s ease, opacity 0.2s ease
+    a:hover
+      opacity: 1 // the theme dims hovered links; we restore the color instead
+    a:hover img
+      filter: none
+      opacity: 1
+
+@media (max-width: 600px)
+  .logo-row
+    --logo-height: 15px
+    gap: 0.6rem 1rem
+
+// profile with a side column: photo + logos under it
+// (profile shortcode with logos="true", layouts/shortcodes/profile.html)
+// desktop/tablet: logos in a 2x2 grid under the photo; phones: one row of four.
+.profile.has-side
+  .profile-side
+    flex: 0 0 30%
+    max-width: 260px
+    margin-right: 1em
+    display: flex
+    flex-direction: column
+    // even spacing: the column spans the bio text from its first line to its last
+    // (margins below match the bio's own margins/padding), and the free height is split
+    // into three equal gaps: above the photo, between photo and logos, below the logos.
+    align-self: stretch
+    justify-content: space-evenly
+    margin-top: 1.25em // bio: 1em margin + line spacing above the first line
+    margin-bottom: 2.7em // bio: 1em margin + 1em padding + last paragraph's 0.5rem + line spacing
+
+  .profile-photo // the photo now fills the side column
+    flex: none
+    width: 100%
+    max-width: none
+    margin: 0
+
+  .logo-row
+    display: grid
+    grid-template-columns: repeat(2, auto) // columns only as wide as the logos...
+    justify-content: center // ...and the 2x2 block centered under the photo
+    justify-items: center
+    align-items: center
+    gap: 0.8rem 1.2rem // rows, columns
+    margin: 0
+
+@media (max-width: 900px)
+  .profile.has-side .profile-side
+    flex-basis: 35%
+    max-width: 240px
+
+@media (max-width: 600px)
+  .profile.has-side
+    .profile-side
+      flex: none
+      align-self: stretch
+      max-width: none
+      margin-right: 0
+      margin-top: 0
+      margin-bottom: 0
+      justify-content: flex-start
+      gap: 1.1rem
+    .profile-photo
+      width: 40%
+      max-width: 160px
+      margin: 1rem auto 0
+    .logo-row
+      display: flex
+      flex-wrap: nowrap
+      justify-content: center
+      gap: 1.1rem
 
 .news-scroll
   // approx. visible entries before scrolling kicks in.

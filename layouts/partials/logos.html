@@ -1,0 +1,18 @@
+{{- /*
+Affiliation logos (universities and companies). Files live in content/images/logos/.
+Styles: .logo-row in assets/sass/_custom.sass.
+Used under the profile photo (profile shortcode with logos="true") or anywhere via {{< logos >}}.
+To add, remove or reorder a logo, edit the list below.
+Optional "scale": size relative to the others (1 = same height), e.g. "1.15" for 15% bigger.
+*/ -}}
+{{- $logos := slice
+  (dict "src" "images/logos/logo_EPFL.svg"   "alt" "EPFL"                      "url" "https://www.epfl.ch/en/")
+  (dict "src" "images/logos/logo_polimi.png" "alt" "Politecnico di Milano"     "url" "https://www.polimi.it/en/" "scale" "1.15")
+  (dict "src" "images/logos/logo_DRS.png"    "alt" "Disney Research | Studios" "url" "https://studios.disneyresearch.com/")
+  (dict "src" "images/logos/logo_adobe.svg"  "alt" "Adobe Research"            "url" "https://research.adobe.com/")
+-}}
+<div class="logo-row">
+  {{- range $logos }}
+  <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" title="{{ .alt }}"><img src="{{ .src | relURL }}" alt="{{ .alt }}"{{ with .scale }} style="{{ printf "--logo-scale: %s" . | safeCSS }}"{{ end }}></a>
+  {{- end }}
+</div>

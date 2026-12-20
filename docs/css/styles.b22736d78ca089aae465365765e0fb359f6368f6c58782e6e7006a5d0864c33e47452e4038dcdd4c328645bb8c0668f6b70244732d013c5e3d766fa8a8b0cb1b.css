@@ -1647,12 +1647,26 @@ code {
     margin-top: 1rem;
     align-self: stretch;
   }
+}
+
+.profile-social .label-short {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .profile-social .label-full {
+    display: none;
+  }
+  .profile-social .label-short {
+    display: inline;
+  }
   .profile-social-box {
-    flex-direction: column;
-    gap: 0.3rem;
+    column-gap: 0.9em;
+    row-gap: 0.3rem;
   }
   .profile-social {
     padding-right: 0;
+    white-space: nowrap;
   }
 }
 

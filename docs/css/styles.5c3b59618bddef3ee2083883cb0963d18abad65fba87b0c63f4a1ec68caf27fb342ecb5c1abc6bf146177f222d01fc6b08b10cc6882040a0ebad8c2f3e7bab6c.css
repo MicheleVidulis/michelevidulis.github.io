@@ -1630,6 +1630,14 @@ code {
 @media (max-width: 600px) {
   .profile {
     gap: 0;
+    text-align: left;
+  }
+  main {
+    padding: 0 20px;
+  }
+  .footer {
+    padding-left: 20px;
+    padding-right: 20px;
   }
   .profile .profile-photo {
     max-width: 160px;
@@ -1637,6 +1645,127 @@ code {
   }
   .profile .profile-info {
     margin-top: 1rem;
+    align-self: stretch;
+  }
+}
+
+.profile-social .label-short {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .profile-social .label-full {
+    display: none;
+  }
+  .profile-social .label-short {
+    display: inline;
+  }
+  .profile-social-box {
+    column-gap: 0.9em;
+    row-gap: 0.3rem;
+  }
+  .profile-social {
+    padding-right: 0;
+    white-space: nowrap;
+  }
+}
+
+.logo-row {
+  --logo-height: 21px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1.5rem;
+  margin: 1.2rem 0 0.5rem;
+}
+
+.logo-row a {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+  line-height: 0;
+}
+
+.logo-row a:hover {
+  opacity: 1;
+}
+
+.logo-row img {
+  width: auto;
+  height: auto;
+  max-height: calc(var(--logo-height) * var(--logo-scale, 1));
+  max-width: 100%;
+  filter: grayscale(100%);
+  opacity: 0.65;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+.logo-row a:hover img {
+  filter: none;
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .logo-row {
+    --logo-height: 15px;
+    gap: 0.6rem 1rem;
+  }
+}
+
+.profile.has-side .profile-side {
+  flex: 0 0 30%;
+  max-width: 260px;
+  margin-right: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;
+  align-self: flex-start;
+  padding-top: 0.3rem;
+}
+
+.profile.has-side .profile-photo {
+  flex: none;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.profile.has-side .logo-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 1.5rem 1.2rem;
+  margin: 0;
+  padding: 0 0.4rem;
+}
+
+@media (max-width: 900px) {
+  .profile.has-side .profile-side {
+    flex-basis: 35%;
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile.has-side .profile-side {
+    flex: none;
+    align-self: stretch;
+    max-width: none;
+    margin-right: 0;
+    padding-top: 0;
+    gap: 1.6rem;
+  }
+  .profile.has-side .profile-photo {
+    width: 40%;
+    max-width: 160px;
+    margin: 1rem auto 0;
+  }
+  .profile.has-side .logo-row {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 1.3rem;
+    padding: 0;
   }
 }
 

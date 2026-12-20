@@ -1645,6 +1645,67 @@ code {
   }
   .profile .profile-info {
     margin-top: 1rem;
+    align-self: stretch;
+  }
+}
+
+.profile-social .label-short {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .profile-social .label-full {
+    display: none;
+  }
+  .profile-social .label-short {
+    display: inline;
+  }
+  .profile-social-box {
+    column-gap: 0.9em;
+    row-gap: 0.3rem;
+  }
+  .profile-social {
+    padding-right: 0;
+    white-space: nowrap;
+  }
+}
+
+.logo-row {
+  --logo-height: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2.2rem;
+  margin: 1.2rem 0 0.5rem;
+}
+
+.logo-row a {
+  display: block;
+  line-height: 0;
+}
+
+.logo-row a:hover {
+  opacity: 1;
+}
+
+.logo-row img {
+  height: var(--logo-height);
+  width: auto;
+  max-width: none;
+  filter: grayscale(100%);
+  opacity: 0.65;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+.logo-row a:hover img {
+  filter: none;
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .logo-row {
+    --logo-height: 22px;
+    gap: 0.9rem 1.4rem;
   }
 }
 

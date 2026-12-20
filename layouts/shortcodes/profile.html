@@ -1,0 +1,37 @@
+{{/*
+Project override of the theme's profile shortcode (themes/bloggraph/layouts/shortcodes/profile.html).
+Adds an optional side column: the photo with the affiliation logos under it.
+Usage (paired):
+{{< profile src="images/profile.png" logos="true" >}}
+Intro text here (this content becomes the profile-info)
+{{< /profile >}}
+Without logos="true" it renders exactly like the theme's version.
+*/}}
+
+{{- $srcRaw := .Get "src" | default "images/profile.png" -}}
+{{- $alt := .Get "alt" | default $.Site.Title -}}
+{{- $withLogos := eq (.Get "logos") "true" -}}
+
+{{- /* Decide how to render the image source: absolute (http/https) or site-local */ -}}
+{{- $isAbs := or (hasPrefix $srcRaw "http://") (hasPrefix $srcRaw "https://") -}}
+{{- $src := cond $isAbs $srcRaw ($srcRaw | relURL) -}}
+
+{{- $photo := printf `<figure class="profile-photo"><img class="profile-avatar" src="%s" alt="%s"></figure>` $src ($alt | htmlEscape) | safeHTML -}}
+
+{{- if .Inner -}}
+<div class="profile{{ if $withLogos }} has-side{{ end }}">
+    {{- if $withLogos }}
+    <div class="profile-side">
+        {{ $photo }}
+        {{ partial "logos.html" . }}
+    </div>
+    {{- else }}
+    {{ $photo }}
+    {{- end }}
+    <div class="profile-info">
+        {{ .Inner | markdownify }}
+    </div>
+</div>
+{{- else -}}
+{{ $photo }}
+{{- end -}}

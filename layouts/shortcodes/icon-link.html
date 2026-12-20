@@ -1,6 +1,7 @@
 <p class="profile-social-box">
-    {{- with $.Site.Params.author.email -}}<a class="profile-social" style="text-decoration: none;" href=mailto:{{ . }}><i class="fas fa-envelope"></i> {{ . }}</a>{{- end -}}
-    {{- with $.Site.Params.author.linkedin -}} <a class="profile-social" style="text-decoration: none;" href=https://linkedin.com/in/{{ . }}><i class="fab fa-linkedin-in"></i> linkedin/{{- . -}}</a>{{- end -}}
-    {{- with $.Site.Params.author.github -}} <a class="profile-social" style="text-decoration: none;" href=https://github.com/{{ . }}><i class="fab fa-github"></i> github/{{- . -}}</a>{{- end -}}
+    {{- /* each link has a full label (desktop) and a short label (phones/small tablets); see .label-full / .label-short in assets/sass/_custom.sass */ -}}
+    {{- with $.Site.Params.author.email -}}<a class="profile-social" style="text-decoration: none;" href=mailto:{{ . }}><i class="fas fa-envelope"></i> <span class="label-full">{{ . }}</span><span class="label-short">Email</span></a>{{- end -}}
+    {{- with $.Site.Params.author.linkedin -}} <a class="profile-social" style="text-decoration: none;" href=https://linkedin.com/in/{{ . }}><i class="fab fa-linkedin-in"></i> <span class="label-full">linkedin/{{- . -}}</span><span class="label-short">LinkedIn</span></a>{{- end -}}
+    {{- with $.Site.Params.author.github -}} <a class="profile-social" style="text-decoration: none;" href=https://github.com/{{ . }}><i class="fab fa-github"></i> <span class="label-full">github/{{- . -}}</span><span class="label-short">GitHub</span></a>{{- end -}}
     {{- with $.Site.Params.author.cv -}}<a class="profile-social" style="text-decoration: none;" href="{{ . }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-user fa-sm"></i> CV</a>{{- end -}}
 </p>

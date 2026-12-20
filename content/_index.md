@@ -9,7 +9,8 @@ image: "profile.png"
 *I will be on the job market starting 2027. Feel free to [reach out](mailto:michele.vidulis@epfl.ch)!*
 <!-- /job-market banner -->
 
-{{< profile src="images/profile.png" >}}
+<!-- logos="true" shows the affiliation logos under the photo (list in layouts/partials/logos.html); remove it to hide them -->
+{{< profile src="images/profile.png" logos="true" >}}
 
 I am a postdoctoral researcher at the [Geometric Computing Laboratory](https://gcm.epfl.ch/), EPFL, where I completed my PhD advised by Prof. [Mark Pauly](https://scholar.google.com/citations?user=bY63wY8AAAAJ&hl=en&oi=ao) in November 2026.
 
